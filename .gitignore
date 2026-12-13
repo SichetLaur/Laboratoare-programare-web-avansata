@@ -1,0 +1,8 @@
+node_modules/
+.turbo/
+dist/
+*.sqlite
+*.sqlite-journal
+*.sqlite-wal
+.env
+.env.local
